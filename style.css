@@ -9,7 +9,7 @@
 }
 
 body {
-    overflow: hidden;
+    overflow-x: hidden;
 }
 
 .container {
@@ -57,6 +57,7 @@ nav {
     height: 100vh;
     background-image: linear-gradient(#db7e7e, #ffc997);
     overflow: hidden;
+    position: relative;
 }
 
 .hero-content {
@@ -146,6 +147,11 @@ nav {
     top: 65%;
     left: 50%;
     animation: rotate-move 10s linear 0s infinite alternate-reverse;
+}
+
+.section-text {
+    line-height: 30px;
+    font-size: 20px;
 }
 
 @keyframes move-up-left {
