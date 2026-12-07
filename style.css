@@ -8,6 +8,10 @@
     font-family: 'Montserrat', sans-serif;
 }
 
+body {
+    overflow: hidden;
+}
+
 .container {
     width: 1300px;
     padding: 100px 15px;
@@ -52,6 +56,7 @@ nav {
 #hero-section {
     height: 100vh;
     background-image: linear-gradient(#db7e7e, #ffc997);
+    overflow: hidden;
 }
 
 .hero-content {
@@ -86,6 +91,7 @@ nav {
 
 .hero-background {
     z-index: -1;
+    overflow: hidden;
 }
 
 
@@ -118,24 +124,28 @@ nav {
     position: absolute;
     bottom: -30px;
     left: 250px;
+    animation: move-right 15s linear 0s infinite;
 }
 
 .circle-dashed-border {
     position: absolute;
     bottom: -180px;
     right: -100px;
+    animation: rotation 10s linear 0s infinite;
 }
 
 .triangle {
     position: absolute;
     top: 20%;
     left: 40%;
+    animation: move-right 25s linear 0s infinite normal;
 }
 
 .octagon {
     position: absolute;
     top: 65%;
     left: 50%;
+    animation: rotate-move 10s linear 0s infinite alternate-reverse;
 }
 
 @keyframes move-up-left {
