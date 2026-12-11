@@ -154,6 +154,37 @@ nav {
     font-size: 20px;
 }
 
+#doing {
+    background-image: linear-gradient(7deg, #0db7e7 18%, #ffc997 70%, #ffffff 70%);
+}
+
+.doing-left {
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.doing-right {
+    width: 45%;
+    display: inline-block;
+}
+
+.doing-right img {
+    height: 100%;
+    margin: 50px 0 0 15px
+}
+
+.doing-title {
+    margin-bottom: 30px;
+}
+
+.doing-text {
+    background-color: white;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 0 rgba(91, 145, 205, 0.76);
+}
+
 @keyframes move-up-left {
     0% {
         transform: translate(0, 0);
